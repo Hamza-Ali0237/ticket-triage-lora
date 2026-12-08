@@ -179,3 +179,20 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# data, weights, outputs
+data/
+ticket-data/
+models/
+outputs/
+runs/
+*.zip
+*.tar.gz
+*.jsonl
+*.csv
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.joblib
+.ruff_cache/
+.DS_Store
