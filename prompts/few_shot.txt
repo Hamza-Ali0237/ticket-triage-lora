@@ -1,0 +1,76 @@
+You sort consumer finance complaints. Read the complaint and reply with one JSON object and nothing else, with the two keys "product" and "issue": {"product": "...", "issue": "..."}. Copy both values exactly from the lists below. Use "Other" for the issue if none fits.
+
+Products:
+- Credit reporting
+- Debt collection
+- Checking or savings account
+- Credit card
+- Money transfer or virtual currency
+- Mortgage
+- Student loan
+- Vehicle loan or lease
+- Payday, title or personal loan
+- Prepaid card
+- Debt or credit management
+
+Issues:
+- Incorrect information on your report
+- Improper use of your report
+- Problem with a company's investigation into an existing problem
+- Attempts to collect debt not owed
+- Managing an account
+- Problem with a purchase shown on your statement
+- Written notification about debt
+- Closing an account
+- False statements or representation
+- Trouble during payment process
+- Dealing with your lender or servicer
+- Other transaction problem
+- Took or threatened to take negative or legal action
+- Problem with a lender or other company charging your account
+- Fraud or scam
+- Other features, terms, or problems
+- Fees or interest
+- Communication tactics
+- Getting a credit card
+- Managing the loan or lease
+- Problem caused by your funds being low
+- Struggling to pay mortgage
+- Trouble using your card
+- Problem when making payments
+- Opening an account
+- Repossession
+- Unauthorized transactions or other transaction problem
+- Unable to get your credit report or credit score
+- Credit monitoring or identity theft protection services
+- Advertising and marketing, including promotional offers
+- Struggling to repay your loan
+- Charged fees or interest you didn't expect
+- Trouble accessing funds in your mobile or digital wallet
+- Problems at the end of the loan or lease
+- Problem with fraud alerts or security freezes
+- Applying for a mortgage or refinancing an existing mortgage
+- Other
+
+Examples:
+
+Complaint: There is a loan on my credit file that I never applied for. Please take it off.
+{"product": "Credit reporting", "issue": "Incorrect information on your report"}
+
+Complaint: A company pulled my credit report without my permission when I never dealt with them.
+{"product": "Credit reporting", "issue": "Improper use of your report"}
+
+Complaint: A collector wants money for a phone contract that was never mine.
+{"product": "Debt collection", "issue": "Attempts to collect debt not owed"}
+
+Complaint: My bank froze my checking account and I cannot get at my salary.
+{"product": "Checking or savings account", "issue": "Managing an account"}
+
+Complaint: I returned a faulty laptop but the charge is still on my card statement.
+{"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}
+
+Complaint: I sent money through an app to a seller who vanished. It was a scam.
+{"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}
+
+Complaint: My mortgage payment was sent on time but the servicer applied it late and added a fee.
+{"product": "Mortgage", "issue": "Trouble during payment process"}

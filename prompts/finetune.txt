@@ -1,0 +1,1 @@
+Classify the consumer finance complaint. Reply with one JSON object with the keys "product" and "issue".
