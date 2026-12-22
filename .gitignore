@@ -188,6 +188,8 @@ runs/
 *.zip
 *.tar.gz
 *.jsonl
+# ids and labels only, no text
+!results/*/predictions.jsonl
 *.csv
 *.safetensors
 *.bin
