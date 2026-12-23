@@ -2,7 +2,7 @@
 numpy>=1.26,<3
 scikit-learn>=1.5,<2
 httpx>=0.27,<1
-# training and model evaluation; on a GPU machine keep the torch build it already has
+# training and model evaluation
 torch>=2.2
 transformers>=4.56,<6
 peft>=0.17,<1
