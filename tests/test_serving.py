@@ -6,7 +6,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from ticket_triage import serve
-from ticket_triage.prompts import load_labels, target
+from ticket_triage.prompts import ROOT, load_labels, target
 
 LABELS = load_labels()
 GOOD = target(LABELS["products"][0], LABELS["issues"][0])
@@ -79,6 +79,12 @@ def test_llama_server_sends_the_saved_prompt(tmp_path, monkeypatch):
     backend = serve.LlamaServer("http://llama:8080/", tmp_path / "p.json")
     assert backend.complete("  hi  ") == GOOD
     assert (sent["prompt"], sent["url"]) == ("<hi>", "http://llama:8080/completion")
+    assert sent["cache_prompt"] is False
+
+
+def test_model_server_keeps_no_prompt_cache():
+    start = (ROOT / "serving" / "start.sh").read_text()
+    assert "--cache-ram 0" in start and "--parallel 1" in start
 
 
 def test_missing_model_files_are_a_clean_503(monkeypatch, tmp_path):

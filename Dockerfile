@@ -1,5 +1,5 @@
 # CPU only. llama.cpp server and the API in one container, one public port.
-FROM ghcr.io/ggml-org/llama.cpp:server
+FROM ghcr.io/ggml-org/llama.cpp:server-b12602
 RUN apt-get update && apt-get install -y --no-install-recommends python3-venv \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /srv

@@ -59,6 +59,8 @@ class LlamaServer:
                 "temperature": 0,
                 "top_k": 1,
                 "repeat_penalty": 1.0,
+                # evaluate as system E did: nothing reused between requests
+                "cache_prompt": False,
             },
             timeout=120,
         )
