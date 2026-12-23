@@ -337,7 +337,9 @@ async function loadResults() {
   }
 }
 
-show(tabs.find((t) => "#" + t.getAttribute("aria-controls") === location.hash) || tabs[0]);
+const fromHash = () => show(tabs.find((t) => "#" + t.getAttribute("aria-controls") === location.hash) || tabs[0]);
+addEventListener("hashchange", fromHash);
+fromHash();
 drawRuns();
 count();
 checkHealth();
