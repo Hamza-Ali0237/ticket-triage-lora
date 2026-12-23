@@ -11,7 +11,7 @@ COPY prompts prompts
 COPY results results
 COPY --chmod=755 serving/start.sh .
 # the model folder is mounted, the weights are never part of the image
-ENV SERVED_PROMPT=/model/served_prompt.json LLAMA_URL=http://127.0.0.1:8080
+ENV SERVED_PROMPT=/model/served_prompt.json LLAMA_URL=http://127.0.0.1:8080 LD_LIBRARY_PATH=/app
 USER nobody
 EXPOSE 8000
 HEALTHCHECK CMD curl -fs http://127.0.0.1:8000/health || exit 1
