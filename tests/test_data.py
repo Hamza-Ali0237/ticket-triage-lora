@@ -11,10 +11,10 @@ from ticket_triage.data import (
 )
 
 LETTER = (
-    "I am writing to dispute an item that appears on my report. This account does not belong to me "
-    "and I request that you remove it within thirty days as the law requires. Dated XX/XX/2024."
+    "The purple lighthouse club keeps billing my pet dragon for tuba lessons that nobody booked, "
+    "and I want the invented charge dropped before the next full moon. Dated XX/XX/2024."
 )
-OTHER = "My mortgage servicer lost the payment I mailed and then charged me a late fee for that month."
+OTHER = "The moon bakery mislaid the seashells I posted and then fined my parrot for a late crumpet."
 
 
 def test_normalize_ignores_redactions_and_numbers():

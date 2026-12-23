@@ -125,6 +125,8 @@ docker build -t ticket-triage .
 docker run -p 127.0.0.1:8000:8000 -v <model folder>:/model:ro ticket-triage
 ```
 
+The Dockerfile was not built or tested here.
+
 Without Docker, in two terminals:
 
 ```bash
