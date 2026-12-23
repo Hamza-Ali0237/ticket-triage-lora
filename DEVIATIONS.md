@@ -4,7 +4,7 @@ Differences between [EVAL_PLAN.md](EVAL_PLAN.md) or the committed setup and what
 
 ## Deviations
 
-1. **Batch size.** Training used `batch_size` 16 with `grad_accum` 1 instead of 8 with 2. A trial at the committed values projected about 97 minutes, over the 90 minute limit set for this change. The number of examples per optimizer step is the same, but rows are grouped into batches differently. The change barely shortened training (projected 96 minutes, actual 96). It was made before any validation or test score of the full run existed. There was one full training run.
+1. **Batch size.** Training used `batch_size` 16 with `grad_accum` 1 instead of 8 with 2. The plan says a changed configuration is chosen on validation loss only and that every run is reported. This change was made on projected training time instead, under a 90 minute limit set before any trial. Two trials of 1,600 rows and 100 steps were run: at 8 with 2 the validation loss was 0.1170 and the projection about 97 minutes; at 16 with 1 it was 0.1225 and about 95 minutes. So the setting used scored slightly worse in the trial, and it did not shorten training (the full run took 96 minutes). The number of examples per optimizer step is the same, but rows are grouped into batches differently. There was one full training run.
 2. **Latency and memory of system E.** They come from a separate run of 100 requests (the first 100 of the served-model subset) with nothing else running. Accuracy comes from all 500.
 
 ## Implementation details that do not change results
@@ -16,4 +16,8 @@ Differences between [EVAL_PLAN.md](EVAL_PLAN.md) or the committed setup and what
 
 ## Where the plan is silent
 
-- The plan does not select among checkpoints. The adapter at the end of training is used.
+- The plan does not select among checkpoints. The adapter at the end of training is used. Its validation loss (0.0757) was also the lowest of those measured (0.095, 0.092 and 0.081 at steps 300, 600 and 900).
+
+## Note on server memory
+
+The llama.cpp server keeps a prompt cache in RAM by default, so its peak memory grows with the number of requests served: 5531 MB after 100 and 10540 MB after 500. The saved figure for E is the one after 100. No request reused a cached prompt: the server logs show every prompt evaluated in full, so latency is not affected.
