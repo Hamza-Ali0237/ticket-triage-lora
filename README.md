@@ -80,8 +80,8 @@ The served setup on a laptop (Intel CPU, `-ngl 0`), measured through the API wit
 
 | | First request | Highest reading |
 | --- | --- | --- |
-| Cache on (default) | 2,296 MB | 7,617 MB |
-| Cache off | 2,294 MB | 2,299 MB |
+| Previous serving flags: cache on, 4 slots, prompt reuse allowed | 2,296 MB | 7,617 MB |
+| Current serving flags: cache off, 1 slot, no reuse | 2,294 MB | 2,299 MB |
 
 The E figures above were measured with the cache on.
 

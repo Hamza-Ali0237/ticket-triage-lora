@@ -28,11 +28,11 @@ A model of this size fits in 16 GB of GPU memory in half precision, so training 
 
 ## A biased split, found and fixed
 
-The first version ordered each unique text by the lowest hash among its copies. Texts copied thousands of times then sorted to the front, which was the test slice: Credit reporting was 63.9% of test and 58.3% of train. Unique texts are now ordered by a hash of the text itself and shuffled again after near-duplicate removal (48.4% and 48.5%). This was found and fixed before the plan was committed and before any result existed. It had to be fixed because the order came from the number of copies: the test set would have been filled with the most copied texts, and every score would have described that slice instead of distinct complaints.
+The first version ordered each unique text by the lowest hash among its copies. Texts copied thousands of times then sorted to the front, which was the test slice: Credit reporting was 63.9% of test and 58.3% of train. Unique texts are now ordered by a hash of the text itself and shuffled again after near-duplicate removal (48.5% and 48.5%). This was found and fixed before the plan was committed and before any result existed. It had to be fixed because the order came from the number of copies: the test set would have been filled with the most copied texts, and every score would have described that slice instead of distinct complaints.
 
 ## No prompt cache in serving
 
-llama.cpp keeps finished prompts in RAM by default, so server memory grows with the number of requests. Complaints rarely repeat, so the cache is switched off (`--cache-ram 0`), and the API asks for no reuse (`cache_prompt: false`), which is also how system E was evaluated. The cost is that the fixed part of the prompt is computed again for every request. One slot (`--parallel 1`) serves one request at a time.
+llama.cpp keeps finished prompts in RAM by default, so server memory grows with the number of requests. Complaints rarely repeat, so the cache is switched off (`--cache-ram 0`), and the API asks for no reuse (`cache_prompt: false`). The second of these is also how system E was evaluated; the server's RAM cache was still on then. The cost is that the fixed part of the prompt is computed again for every request. One slot (`--parallel 1`) serves one request at a time.
 
 ## One container
 
