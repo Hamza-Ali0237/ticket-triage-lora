@@ -9,7 +9,12 @@ Fine-tune a small open model with LoRA to turn a consumer complaint into strict 
 ## Status
 
 <!-- results:start -->
-No results yet.
+So far only the baseline has been run, on the 4,000 test complaints. No language model result exists yet, so nothing here says whether fine-tuning is worth it. Intervals are 95% Wilson.
+
+| System | Product exact | Issue exact | Both exact | Macro-F1, product / issue |
+| --- | --- | --- | --- | --- |
+| Most common labels (reference) | 1,938/4,000 (48.4%, 46.9% to 50.0%) | 952/4,000 (23.8%, 22.5% to 25.1%) | 923/4,000 (23.1%, 21.8% to 24.4%) | 0.059 / 0.010 |
+| C: TF-IDF and logistic regression | 3,250/4,000 (81.2%, 80.0% to 82.4%) | 2,114/4,000 (52.8%, 51.3% to 54.4%) | 1,982/4,000 (49.5%, 48.0% to 51.1%) | 0.633 / 0.344 |
 <!-- results:end -->
 
 The rules for judging the fine-tune were committed before any model result: [EVAL_PLAN.md](EVAL_PLAN.md). A tie or a loss will be published the same way a win would be.
@@ -51,7 +56,7 @@ Model weights and raw model outputs stay outside the repository.
 
 ## Serve it
 
-Merge and convert (needs a [llama.cpp](https://github.com/ggml-org/llama.cpp) checkout with `llama-quantize` built):
+Merge and convert (needs a [llama.cpp](https://github.com/ggml-org/llama.cpp) checkout with `llama-quantize` built, plus the `gguf` and `sentencepiece` packages):
 
 ```bash
 python -m ticket_triage.merge --adapter <adapter> --out <merged>
