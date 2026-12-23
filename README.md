@@ -1,3 +1,5 @@
+![Customer complaint triage: the fine-tune beats a TF-IDF baseline on 4,000 complaints](docs/img/hero.png)
+
 # ticket-triage-lora
 
 Fine-tune a small open model with LoRA to turn a consumer complaint into strict JSON with a product and an issue, and measure whether that is worth it for this task compared with simpler options.
@@ -7,6 +9,10 @@ Fine-tune a small open model with LoRA to turn a consumer complaint into strict 
 ```
 
 The base model is [Qwen3 1.7B](https://huggingface.co/Qwen/Qwen3-1.7B), trained on a single T4 GPU. The quantized model is served on a CPU by llama.cpp, with a small API and web page in front. This is a research demo.
+
+## How it works
+
+![Seven steps from raw complaints to a served model](docs/img/pipeline.png)
 
 ## Results
 
@@ -19,6 +25,8 @@ The rules for judging the fine-tune were committed before any model result: [EVA
 | C | TF-IDF and logistic regression |
 | D | LoRA fine-tune of the base model |
 | E | D merged, quantized to GGUF Q4_K_M, served by llama.cpp on CPU |
+
+![Share of complaints with both labels right, per system, with 95% intervals](docs/img/results.png)
 
 ### Full test set, 4,000 complaints
 
@@ -117,6 +125,8 @@ python -m ticket_triage.compare results/D results/C --out results/D_vs_C.json
 The conversion needs a [llama.cpp](https://github.com/ggml-org/llama.cpp) checkout with `llama-quantize` built, plus the `gguf` and `sentencepiece` packages. The published numbers used llama.cpp commit `ee3a819`. Model weights and raw model outputs stay outside the repository.
 
 ## Serve it
+
+![The triage page answering an invented complaint](docs/img/triage.png)
 
 With Docker, using a model folder that holds `model-q4_k_m.gguf` and `served_prompt.json`:
 
