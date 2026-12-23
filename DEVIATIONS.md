@@ -21,3 +21,5 @@ Differences between [EVAL_PLAN.md](EVAL_PLAN.md) or the committed setup and what
 ## Note on server memory
 
 The llama.cpp server keeps a prompt cache in RAM by default, so its peak memory grows with the number of requests served: 5531 MB after 100 and 10540 MB after 500. The saved figure for E is the one after 100. No request reused a cached prompt: the server logs show every prompt evaluated in full, so latency is not affected.
+
+The serving setup was changed afterwards to turn that cache off (`--cache-ram 0`). The saved results were not rerun or edited.
