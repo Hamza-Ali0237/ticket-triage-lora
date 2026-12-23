@@ -1,0 +1,73 @@
+{
+  "eval_plan_commit": "e8fe42ead7d75c20c722420dab8340fc64d78a7c",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "seeds": {
+    "splits": 13,
+    "training": 13,
+    "bootstrap": 13
+  },
+  "gpu": "Tesla T4, one used",
+  "training": {
+    "code_commit": "86b757e7a5f0f4b0c0a5a547ce07cc08428aa635",
+    "config": {
+      "model": "Qwen/Qwen3-1.7B",
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "seed": 13,
+      "epochs": 1,
+      "batch_size": 16,
+      "grad_accum": 1,
+      "learning_rate": 0.0002,
+      "weight_decay": 0.01,
+      "warmup_share": 0.05,
+      "max_grad_norm": 1.0,
+      "lora_r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "gradient_checkpointing": true,
+      "log_every": 20,
+      "val_every": 300
+    },
+    "train_rows": 20000,
+    "val_rows": 1000,
+    "seconds": 5752,
+    "peak_gpu_memory_gb": 10.75,
+    "final_loss": 0.06852439939975738,
+    "val_loss_by_step": {
+      "300": 0.09520217573948539,
+      "600": 0.09188849215073217,
+      "900": 0.08120922996650612,
+      "1200": 0.07609276982395642,
+      "1250": 0.0756564455256489
+    },
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "peft": "0.22.0"
+  },
+  "evaluation": {
+    "code_commit": "73d7096d57beaa5cd2954418c74d2d0c041dc729",
+    "torch": "2.11.0",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "dtype": "float16"
+  },
+  "served_model": {
+    "quantization": "Q4_K_M",
+    "gguf_sha256": "0b159ea635495101d83011e6f07d99e7215eaa36a90932829eb5d8e8735afe7a",
+    "llama_cpp_commit": "ee3a81919c06e80d264a0d5ce3b5df6e5f49d722",
+    "accuracy_requests": 500,
+    "latency_requests": 100,
+    "virtual_cpus": 4,
+    "server_threads": 2,
+    "server_memory_note": "peak memory grows with requests served because llama.cpp keeps a prompt cache in RAM by default: 5531 MB after 100 requests, 10540 MB after 500"
+  }
+}

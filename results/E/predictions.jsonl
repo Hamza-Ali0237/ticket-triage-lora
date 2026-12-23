@@ -1,0 +1,500 @@
+{"id": 13085497, "product": "Credit reporting", "issue": "Unable to get your credit report or credit score", "pred": {"product": "Credit reporting", "issue": "Unable to get your credit report or credit score"}}
+{"id": 9573505, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 21120234, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 16583434, "product": "Credit card", "issue": "Closing an account", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 10429958, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Money transfer or virtual currency", "issue": "Other"}}
+{"id": 15347008, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10934411, "product": "Mortgage", "issue": "Other", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 12620250, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17318898, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13904778, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14758607, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 15007245, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8609892, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10035396, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13789045, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 8567822, "product": "Vehicle loan or lease", "issue": "Incorrect information on your report", "pred": {"product": "Vehicle loan or lease", "issue": "Other"}}
+{"id": 12187825, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 18072245, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16706842, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 11202000, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9476180, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12731752, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11016492, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 13451514, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 7863134, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7673464, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9971179, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 8762807, "product": "Money transfer or virtual currency", "issue": "Fraud or scam", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 10633634, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 8934081, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 14548463, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 19111947, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 15141777, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 14482078, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 14067743, "product": "Vehicle loan or lease", "issue": "Other", "pred": {"product": "Vehicle loan or lease", "issue": "Other"}}
+{"id": 10199042, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12407720, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12018208, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 11833263, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 18278065, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 9389660, "product": "Prepaid card", "issue": "Other", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9483439, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9171451, "product": "Credit card", "issue": "Other features, terms, or problems", "pred": {"product": "Credit card", "issue": "Other features, terms, or problems"}}
+{"id": 10976011, "product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account", "pred": {"product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account"}}
+{"id": 10763110, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 12340890, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9708281, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11094868, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9141566, "product": "Credit card", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15807231, "product": "Money transfer or virtual currency", "issue": "Fraud or scam", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 13778283, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 8515750, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 14915117, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9442898, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 11833309, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10459931, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 18279296, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 7784104, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 22620248, "product": "Vehicle loan or lease", "issue": "Managing the loan or lease", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9596800, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 10399543, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9923497, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12276049, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11551196, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11454058, "product": "Mortgage", "issue": "Struggling to pay mortgage", "pred": {"product": "Mortgage", "issue": "Struggling to pay mortgage"}}
+{"id": 15480839, "product": "Mortgage", "issue": "Struggling to pay mortgage", "pred": {"product": "Mortgage", "issue": "Struggling to pay mortgage"}}
+{"id": 14904012, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Student loan", "issue": "Incorrect information on your report"}}
+{"id": 15392614, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7941310, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 7902190, "product": "Vehicle loan or lease", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 10815697, "product": "Credit reporting", "issue": "Credit monitoring or identity theft protection services", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11382812, "product": "Money transfer or virtual currency", "issue": "Unauthorized transactions or other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 15769058, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 7915366, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 11624335, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 14223119, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12284393, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9254269, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 17454072, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 8496679, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 18365282, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 11719395, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10692983, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 10124484, "product": "Student loan", "issue": "Struggling to repay your loan", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 16392270, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15091272, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9250475, "product": "Prepaid card", "issue": "Other", "pred": {"product": "Prepaid card", "issue": "Trouble using your card"}}
+{"id": 8126706, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 16388454, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16141426, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17105379, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 11486296, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9690050, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10809221, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7740487, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 11469981, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 18376265, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Vehicle loan or lease", "issue": "Repossession"}}
+{"id": 14870060, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11247383, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 13194290, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 8250148, "product": "Vehicle loan or lease", "issue": "Other", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 9439782, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10169665, "product": "Vehicle loan or lease", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Vehicle loan or lease", "issue": "Repossession"}}
+{"id": 11949785, "product": "Mortgage", "issue": "Other", "pred": {"product": "Mortgage", "issue": "Other"}}
+{"id": 15071201, "product": "Credit reporting", "issue": "Unable to get your credit report or credit score", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15448808, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 11642667, "product": "Debt or credit management", "issue": "Other", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 9645448, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16623672, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8658057, "product": "Vehicle loan or lease", "issue": "Other", "pred": {"product": "Vehicle loan or lease", "issue": "Other"}}
+{"id": 8158062, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 13054571, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14111373, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16217937, "product": "Prepaid card", "issue": "Other", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 10826448, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Other"}}
+{"id": 8147957, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11624545, "product": "Money transfer or virtual currency", "issue": "Unauthorized transactions or other transaction problem", "pred": {"product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account"}}
+{"id": 7826816, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 13850851, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17298728, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 10517612, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12726761, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 20879567, "product": "Debt or credit management", "issue": "Other", "pred": {"product": "Debt or credit management", "issue": "Other"}}
+{"id": 8788891, "product": "Credit card", "issue": "Fees or interest", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 17323235, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "False statements or representation"}}
+{"id": 23992847, "product": "Checking or savings account", "issue": "Problem caused by your funds being low", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 14371394, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 10185995, "product": "Credit card", "issue": "Getting a credit card", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 9704421, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11740655, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15236031, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13560841, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 18794594, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 17067740, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 20010298, "product": "Debt collection", "issue": "Other", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 16933313, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11439230, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11454847, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 11554239, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11577274, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 8479869, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 17940453, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 11294139, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8559235, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 10988720, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14187209, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13286510, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 8753173, "product": "Credit card", "issue": "Getting a credit card", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8408680, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 14703767, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 16766501, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8309281, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 11382758, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 15742993, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7906727, "product": "Mortgage", "issue": "Applying for a mortgage or refinancing an existing mortgage", "pred": {"product": "Mortgage", "issue": "Other"}}
+{"id": 16804005, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 23514623, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 9909339, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13956004, "product": "Credit card", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9644432, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8573427, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 17236234, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 18392379, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 11522368, "product": "Credit reporting", "issue": "Unable to get your credit report or credit score", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 8363803, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 8376039, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11579511, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9070505, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 13914027, "product": "Payday, title or personal loan", "issue": "Charged fees or interest you didn't expect", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 12393678, "product": "Payday, title or personal loan", "issue": "Charged fees or interest you didn't expect", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 13517288, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 8072237, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 8283143, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 12259152, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10130355, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 20551007, "product": "Vehicle loan or lease", "issue": "Problems at the end of the loan or lease", "pred": {"product": "Vehicle loan or lease", "issue": "Problems at the end of the loan or lease"}}
+{"id": 9213583, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16431919, "product": "Money transfer or virtual currency", "issue": "Unauthorized transactions or other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 14953647, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10591236, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 23320727, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 11653817, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11173761, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 21533355, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 14177262, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12192560, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8986611, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 7659505, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 18275569, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 13540974, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14372025, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8094112, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 23684638, "product": "Debt or credit management", "issue": "Other", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 12865715, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 7802118, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10851314, "product": "Money transfer or virtual currency", "issue": "Fraud or scam", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 9412193, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9808634, "product": "Mortgage", "issue": "Applying for a mortgage or refinancing an existing mortgage", "pred": {"product": "Mortgage", "issue": "Other"}}
+{"id": 12188973, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14645768, "product": "Credit card", "issue": "Other features, terms, or problems", "pred": {"product": "Credit card", "issue": "Other features, terms, or problems"}}
+{"id": 12136267, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 7829260, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 16305326, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8148357, "product": "Credit reporting", "issue": "Unable to get your credit report or credit score", "pred": {"product": "Credit reporting", "issue": "Unable to get your credit report or credit score"}}
+{"id": 16299038, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 8738617, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 7614672, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11544608, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12044261, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 17111049, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 9203991, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14582614, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8299569, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 16761597, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17844593, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8558844, "product": "Credit card", "issue": "Trouble using your card", "pred": {"product": "Credit card", "issue": "Trouble using your card"}}
+{"id": 13026766, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 11682346, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 16226760, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10280897, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11276719, "product": "Money transfer or virtual currency", "issue": "Fraud or scam", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 12512309, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 12536836, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 9651147, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 8475140, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10413436, "product": "Money transfer or virtual currency", "issue": "Other", "pred": {"product": "Vehicle loan or lease", "issue": "Managing the loan or lease"}}
+{"id": 20069594, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 8461225, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 11559707, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 12624705, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11379147, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8722047, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15961301, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 7703424, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 7701415, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12482640, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 21757513, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 14920105, "product": "Payday, title or personal loan", "issue": "Charged fees or interest you didn't expect", "pred": {"product": "Payday, title or personal loan", "issue": "Charged fees or interest you didn't expect"}}
+{"id": 20512080, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 13184753, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13430456, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8754827, "product": "Credit card", "issue": "Problem when making payments", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 15254273, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9815629, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 8472909, "product": "Money transfer or virtual currency", "issue": "Other", "pred": {"product": "Money transfer or virtual currency", "issue": "Trouble accessing funds in your mobile or digital wallet"}}
+{"id": 13972902, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11531990, "product": "Checking or savings account", "issue": "Problem caused by your funds being low", "pred": {"product": "Checking or savings account", "issue": "Problem caused by your funds being low"}}
+{"id": 9142719, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16086811, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 14557381, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9575028, "product": "Credit card", "issue": "Other features, terms, or problems", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 7772264, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 23713372, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 7984470, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 15759383, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13777120, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 7736168, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 8941709, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 12129430, "product": "Student loan", "issue": "Improper use of your report", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 11572391, "product": "Checking or savings account", "issue": "Problem caused by your funds being low", "pred": {"product": "Checking or savings account", "issue": "Problem caused by your funds being low"}}
+{"id": 10033828, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 10107381, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 15250739, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Other"}}
+{"id": 17831296, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11835240, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 9212395, "product": "Money transfer or virtual currency", "issue": "Fraud or scam", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 12606815, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Money transfer or virtual currency", "issue": "Other"}}
+{"id": 17384283, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 18464140, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Took or threatened to take negative or legal action"}}
+{"id": 14465666, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 7883235, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 18274720, "product": "Student loan", "issue": "Struggling to repay your loan", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 11729922, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8615934, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14575576, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 10958840, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 9035384, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14628513, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 13480905, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9196804, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Struggling to repay your loan"}}
+{"id": 18301623, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 8036416, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15236277, "product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account", "pred": {"product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account"}}
+{"id": 10331050, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 9770576, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 12067105, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 22600815, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9094187, "product": "Checking or savings account", "issue": "Opening an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 11453333, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9704939, "product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 11676203, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 11632884, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 15126930, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 21192060, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 12470635, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11652907, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 16799089, "product": "Checking or savings account", "issue": "Problem caused by your funds being low", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 7618153, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12911627, "product": "Vehicle loan or lease", "issue": "Repossession", "pred": {"product": "Vehicle loan or lease", "issue": "Managing the loan or lease"}}
+{"id": 8061835, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 16113292, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Vehicle loan or lease", "issue": "Incorrect information on your report"}}
+{"id": 11707341, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11350330, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 13572308, "product": "Credit card", "issue": "Fees or interest", "pred": {"product": "Payday, title or personal loan", "issue": "Charged fees or interest you didn't expect"}}
+{"id": 19267662, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 8476026, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 13342148, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 10162404, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 18680652, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 13511181, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 20833262, "product": "Money transfer or virtual currency", "issue": "Other", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 7854505, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Debt collection", "issue": "Took or threatened to take negative or legal action"}}
+{"id": 10553457, "product": "Vehicle loan or lease", "issue": "Managing the loan or lease", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 12339378, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11466811, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 14318438, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 20704754, "product": "Credit card", "issue": "Closing an account", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9855734, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 18403843, "product": "Credit card", "issue": "Problem with a purchase shown on your statement", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 9097022, "product": "Credit card", "issue": "Credit monitoring or identity theft protection services", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7687657, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 10122529, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 11008317, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 7489810, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 24160882, "product": "Credit card", "issue": "Trouble using your card", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14014110, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 22657394, "product": "Debt or credit management", "issue": "Other", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 19109673, "product": "Credit card", "issue": "Other features, terms, or problems", "pred": {"product": "Credit card", "issue": "Other features, terms, or problems"}}
+{"id": 16170917, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 10039087, "product": "Money transfer or virtual currency", "issue": "Unauthorized transactions or other transaction problem", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 7748363, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 10825818, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9925785, "product": "Credit card", "issue": "Problem when making payments", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17926025, "product": "Prepaid card", "issue": "Other", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9056085, "product": "Checking or savings account", "issue": "Problem caused by your funds being low", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 8107089, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15217267, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11497118, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9181180, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9601379, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 17857566, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 15532809, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 19909922, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 18549403, "product": "Vehicle loan or lease", "issue": "Managing the loan or lease", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 11618757, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8844448, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17523248, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 19589300, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 10858651, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 10909091, "product": "Credit card", "issue": "Fees or interest", "pred": {"product": "Credit card", "issue": "Fees or interest"}}
+{"id": 12931959, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 8670139, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15114494, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 9969070, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 18126553, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 15070537, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 8806431, "product": "Credit card", "issue": "Getting a credit card", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 7888945, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 19553931, "product": "Credit card", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8106487, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9641387, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9811153, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 19442115, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 14293214, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 10288278, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8522592, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 13195015, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7762474, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17123083, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 13505822, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 10527364, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10020449, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 16989853, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 9799278, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 13336937, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 21838655, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 12729022, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7560384, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10425862, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 9420567, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 15415116, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17126144, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit card", "issue": "Problem with a purchase shown on your statement"}}
+{"id": 10597980, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 22962421, "product": "Credit card", "issue": "Closing an account", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 10127696, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12263597, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10766482, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12785872, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11722576, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 11035369, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12015884, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 12573150, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8714064, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 16198815, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 9642653, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11212453, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8485895, "product": "Vehicle loan or lease", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 20701481, "product": "Money transfer or virtual currency", "issue": "Unauthorized transactions or other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Fraud or scam"}}
+{"id": 7906296, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 8137844, "product": "Credit card", "issue": "Other features, terms, or problems", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 8310225, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9405614, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 17364044, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 8856171, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 22777819, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 11005683, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11315746, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 19697298, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7931028, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 10730754, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10456520, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12591677, "product": "Credit card", "issue": "Advertising and marketing, including promotional offers", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 19175963, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 23026859, "product": "Mortgage", "issue": "Other", "pred": {"product": "Mortgage", "issue": "Other"}}
+{"id": 8662672, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Debt collection", "issue": "Took or threatened to take negative or legal action"}}
+{"id": 23313935, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 18653741, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 13645296, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12826214, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 10852967, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 19989913, "product": "Checking or savings account", "issue": "Problem with a lender or other company charging your account", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 7974684, "product": "Debt or credit management", "issue": "Other", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16982203, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Written notification about debt"}}
+{"id": 9621011, "product": "Payday, title or personal loan", "issue": "Other", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 11337357, "product": "Payday, title or personal loan", "issue": "Charged fees or interest you didn't expect", "pred": {"product": "Credit card", "issue": "Other features, terms, or problems"}}
+{"id": 11138198, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 8053706, "product": "Credit card", "issue": "Fees or interest", "pred": {"product": "Credit card", "issue": "Fees or interest"}}
+{"id": 15116225, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8639809, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 10148672, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Mortgage", "issue": "Incorrect information on your report"}}
+{"id": 11327308, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 21283167, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Money transfer or virtual currency", "issue": "Other"}}
+{"id": 11626062, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 14136717, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12299027, "product": "Checking or savings account", "issue": "Managing an account", "pred": {"product": "Checking or savings account", "issue": "Managing an account"}}
+{"id": 14228892, "product": "Credit card", "issue": "Getting a credit card", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 12371773, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7814984, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 14081375, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8748512, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 10284609, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 9158750, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 18960486, "product": "Credit card", "issue": "Fees or interest", "pred": {"product": "Credit card", "issue": "Fees or interest"}}
+{"id": 17621491, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11948177, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 11585280, "product": "Money transfer or virtual currency", "issue": "Other transaction problem", "pred": {"product": "Money transfer or virtual currency", "issue": "Other transaction problem"}}
+{"id": 13532960, "product": "Vehicle loan or lease", "issue": "Repossession", "pred": {"product": "Vehicle loan or lease", "issue": "Incorrect information on your report"}}
+{"id": 12304898, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 12205768, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 8012021, "product": "Debt collection", "issue": "Communication tactics", "pred": {"product": "Debt collection", "issue": "Communication tactics"}}
+{"id": 20968973, "product": "Vehicle loan or lease", "issue": "Managing the loan or lease", "pred": {"product": "Vehicle loan or lease", "issue": "Repossession"}}
+{"id": 9084616, "product": "Credit card", "issue": "Getting a credit card", "pred": {"product": "Credit card", "issue": "Getting a credit card"}}
+{"id": 12497766, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Debt collection", "issue": "Took or threatened to take negative or legal action"}}
+{"id": 9294788, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13441052, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 18905678, "product": "Debt collection", "issue": "False statements or representation", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 16928401, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 16323401, "product": "Credit card", "issue": "Closing an account", "pred": {"product": "Credit card", "issue": "Closing an account"}}
+{"id": 13076015, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 17087483, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 16949523, "product": "Credit card", "issue": "Problem with fraud alerts or security freezes", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15050391, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14626241, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 11003589, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 16836440, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 12589739, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11622152, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 10766350, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 20777801, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 8006061, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9764562, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 20285286, "product": "Credit card", "issue": "Problem when making payments", "pred": {"product": "Credit card", "issue": "Other features, terms, or problems"}}
+{"id": 7530388, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Struggling to pay mortgage"}}
+{"id": 7638903, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 7529379, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 13918721, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 9213234, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Vehicle loan or lease", "issue": "Managing the loan or lease"}}
+{"id": 11432944, "product": "Credit reporting", "issue": "Unable to get your credit report or credit score", "pred": {"product": "Credit reporting", "issue": "Unable to get your credit report or credit score"}}
+{"id": 11772168, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 20289938, "product": "Mortgage", "issue": "Applying for a mortgage or refinancing an existing mortgage", "pred": {"product": "Payday, title or personal loan", "issue": "Other"}}
+{"id": 11495771, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 15788730, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14668395, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14347300, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11636929, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 8612690, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11130981, "product": "Debt collection", "issue": "Attempts to collect debt not owed", "pred": {"product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem"}}
+{"id": 11008841, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
+{"id": 10256294, "product": "Mortgage", "issue": "Trouble during payment process", "pred": {"product": "Mortgage", "issue": "Trouble during payment process"}}
+{"id": 16963827, "product": "Debt collection", "issue": "Took or threatened to take negative or legal action", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 12034833, "product": "Debt or credit management", "issue": "Other", "pred": {"product": "Debt collection", "issue": "Attempts to collect debt not owed"}}
+{"id": 17213611, "product": "Debt collection", "issue": "Written notification about debt", "pred": {"product": "Debt collection", "issue": "Took or threatened to take negative or legal action"}}
+{"id": 16849059, "product": "Credit reporting", "issue": "Incorrect information on your report", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 14361584, "product": "Credit card", "issue": "Fees or interest", "pred": {"product": "Credit card", "issue": "Fees or interest"}}
+{"id": 8949617, "product": "Credit card", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7892429, "product": "Student loan", "issue": "Dealing with your lender or servicer", "pred": {"product": "Student loan", "issue": "Dealing with your lender or servicer"}}
+{"id": 11216579, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 7984602, "product": "Credit reporting", "issue": "Improper use of your report", "pred": {"product": "Credit reporting", "issue": "Improper use of your report"}}
+{"id": 11629280, "product": "Credit reporting", "issue": "Problem with a company's investigation into an existing problem", "pred": {"product": "Credit reporting", "issue": "Incorrect information on your report"}}
+{"id": 15628887, "product": "Checking or savings account", "issue": "Closing an account", "pred": {"product": "Checking or savings account", "issue": "Closing an account"}}
