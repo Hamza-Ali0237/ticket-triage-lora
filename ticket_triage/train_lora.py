@@ -73,6 +73,19 @@ def add_lora(model, cfg):
     return get_peft_model(model, lora)
 
 
+def answer_loss(model, batch):
+    """The model's own loss, with logits built only where an answer token is predicted.
+
+    Logits for every position of a long batch do not fit in 16 GB.
+    """
+    next_labels = batch["labels"][:, 1:]
+    keep = (next_labels != -100).any(0).nonzero().squeeze(1)
+    logits = model(
+        input_ids=batch["input_ids"], attention_mask=batch["attention_mask"], logits_to_keep=keep
+    ).logits
+    return torch.nn.functional.cross_entropy(logits.float().flatten(0, 1), next_labels[:, keep].flatten())
+
+
 @torch.inference_mode()
 def validation_loss(model, examples, size, pad_id, device, amp):
     model.eval()
@@ -81,7 +94,7 @@ def validation_loss(model, examples, size, pad_id, device, amp):
         batch = {k: v.to(device) for k, v in collate(examples[i : i + size], pad_id).items()}
         n = int((batch["labels"][:, 1:] != -100).sum())
         with torch.autocast(device, dtype=torch.float16, enabled=amp):
-            total += model(**batch).loss.item() * n
+            total += answer_loss(model, batch).item() * n
         tokens += n
     model.train()
     return total / tokens
@@ -116,7 +129,7 @@ def train(model, train_examples, val_examples, cfg, pad_id, log):
                 n = int((batch["labels"][:, 1:] != -100).sum())
                 batch = {k: v.to(device) for k, v in batch.items()}
                 with torch.autocast(device, dtype=torch.float16, enabled=amp):
-                    loss = model(**batch).loss * n / tokens
+                    loss = answer_loss(model, batch) * n / tokens
                 if not torch.isfinite(loss):
                     raise RuntimeError(f"loss is not finite at step {step}")
                 scaler.scale(loss).backward()

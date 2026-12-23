@@ -78,3 +78,11 @@ def test_a_few_steps_reduce_the_loss_on_one_batch():
     train_lora.train(model, examples, [], cfg, TOK.pad_token_id, log.append)
     assert log[-1]["loss"] < 0.8 * log[0]["loss"]
     assert all(torch.isfinite(p).all() for p in model.parameters())
+
+
+def test_answer_loss_matches_the_model_loss():
+    examples = [train_lora.encode(TOK, SYSTEM, r) for r in tiny.rows(load_labels(), 4)]
+    batch = train_lora.collate(examples, TOK.pad_token_id)
+    model = tiny.model().eval()
+    with torch.no_grad():
+        assert torch.isclose(train_lora.answer_loss(model, batch), model(**batch).loss)
