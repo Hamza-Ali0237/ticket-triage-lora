@@ -14,7 +14,7 @@ So far only the baseline has been run, on the 4,000 test complaints. No language
 | System | Product exact | Issue exact | Both exact | Macro-F1, product / issue |
 | --- | --- | --- | --- | --- |
 | Most common labels (reference) | 1,938/4,000 (48.4%, 46.9% to 50.0%) | 952/4,000 (23.8%, 22.5% to 25.1%) | 923/4,000 (23.1%, 21.8% to 24.4%) | 0.059 / 0.010 |
-| C: TF-IDF and logistic regression | 3,250/4,000 (81.2%, 80.0% to 82.4%) | 2,114/4,000 (52.8%, 51.3% to 54.4%) | 1,982/4,000 (49.5%, 48.0% to 51.1%) | 0.633 / 0.344 |
+| C: TF-IDF and logistic regression | 3,250/4,000 (81.3%, 80.0% to 82.4%) | 2,114/4,000 (52.8%, 51.3% to 54.4%) | 1,982/4,000 (49.5%, 48.0% to 51.1%) | 0.633 / 0.344 |
 <!-- results:end -->
 
 The rules for judging the fine-tune were committed before any model result: [EVAL_PLAN.md](EVAL_PLAN.md). A tie or a loss will be published the same way a win would be.
