@@ -1,0 +1,5 @@
+.git
+.venv
+*.gguf
+*.safetensors
+__pycache__

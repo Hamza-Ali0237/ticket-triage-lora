@@ -1,0 +1,102 @@
+{
+  "system": "A",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "prompt": "zero_shot",
+  "seconds": 1163.0,
+  "provenance": {
+    "eval_plan_commit": "e8fe42ead7d75c20c722420dab8340fc64d78a7c",
+    "eval_plan_modified": false,
+    "code_commit": "73d7096d57beaa5cd2954418c74d2d0c041dc729",
+    "sha256": {
+      "prompts/few_shot.txt": "375dd35290aacfc9c20ea5dd466f7c44b7d9be7c58af7a97a849ec4f1dc78705",
+      "prompts/finetune.txt": "8efed55ffd33bdf9a82d409526e8573f79f8a48841ae4a1c7d7b3b1cab4f2ab4",
+      "prompts/labels.json": "95b8986a5a441bec93d2784eb754d9620c7137971409e3f7c7397b5e5059a10b",
+      "prompts/zero_shot.txt": "8ce1fc84911192c9d0fbe631d5722c22a61087b2cd844b1c7fc89f294b5b9904",
+      "splits.json": "15b0f468eff57747d3b8c79d88ea52686d0247f4d516be4909e7b1da91ec6d23",
+      "EVAL_PLAN.md": "927ac462ec3100850d24ee3e4c86913281b2e7d2941a866d4536a04398d9f482"
+    }
+  },
+  "test": {
+    "n": 4000,
+    "valid_json": {
+      "count": 3542,
+      "n": 4000,
+      "rate": 0.8855,
+      "ci95": [
+        0.8752602553146898,
+        0.8950000138972918
+      ]
+    },
+    "product_exact": {
+      "count": 2481,
+      "n": 4000,
+      "rate": 0.62025,
+      "ci95": [
+        0.6051013130366343,
+        0.6351679408485558
+      ]
+    },
+    "issue_exact": {
+      "count": 442,
+      "n": 4000,
+      "rate": 0.1105,
+      "ci95": [
+        0.1011555193540146,
+        0.12059188698044243
+      ]
+    },
+    "both_exact": {
+      "count": 381,
+      "n": 4000,
+      "rate": 0.09525,
+      "ci95": [
+        0.08653706173050497,
+        0.10473960762474914
+      ]
+    },
+    "product_macro_f1": 0.4540754414083123,
+    "issue_macro_f1": 0.039447250607539015
+  },
+  "subset": {
+    "n": 500,
+    "valid_json": {
+      "count": 438,
+      "n": 500,
+      "rate": 0.876,
+      "ci95": [
+        0.8442125868387284,
+        0.9020539090444238
+      ]
+    },
+    "product_exact": {
+      "count": 302,
+      "n": 500,
+      "rate": 0.604,
+      "ci95": [
+        0.5604958403398934,
+        0.6459182968192763
+      ]
+    },
+    "issue_exact": {
+      "count": 59,
+      "n": 500,
+      "rate": 0.118,
+      "ci95": [
+        0.09259300807308093,
+        0.149231988130738
+      ]
+    },
+    "both_exact": {
+      "count": 55,
+      "n": 500,
+      "rate": 0.11,
+      "ci95": [
+        0.08549141498551378,
+        0.1404555706675998
+      ]
+    },
+    "product_macro_f1": 0.42875631331017944,
+    "issue_macro_f1": 0.044202636406600625
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ticket triage</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div>
+        <h1>Ticket triage</h1>
+        <p class="muted">Sorts a consumer complaint into a product and an issue</p>
+      </div>
+      <nav role="tablist" aria-label="Sections">
+        <button role="tab" id="tab-triage" aria-controls="triage" aria-selected="true">Triage</button>
+        <button role="tab" id="tab-results" aria-controls="results" aria-selected="false" tabindex="-1">Results</button>
+        <button role="tab" id="tab-about" aria-controls="about" aria-selected="false" tabindex="-1">About</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="down" class="notice" role="status" hidden>
+      The model server is not reachable, so triage will not work right now. The Results tab still does.
+      <button type="button" class="quiet" id="recheck">Check again</button>
+    </p>
+
+    <section role="tabpanel" id="triage" aria-labelledby="tab-triage">
+      <div class="columns">
+        <form class="card" id="form">
+          <label for="narrative">Complaint</label>
+          <p class="muted" id="hint">Write it the way a customer would. Do not paste anyone's real personal details.</p>
+          <textarea id="narrative" rows="9" maxlength="2000" aria-describedby="hint counter" required></textarea>
+          <p class="counter muted" id="counter">0 of 2000 characters</p>
+          <p class="muted examples-title" id="examples-title">Invented examples</p>
+          <div class="examples" id="examples" role="group" aria-labelledby="examples-title"></div>
+          <button type="submit" class="primary" id="go">Triage</button>
+        </form>
+
+        <div>
+          <div class="card result" id="result" aria-live="polite">
+            <p class="muted empty">The product and issue will appear here.</p>
+          </div>
+          <div class="card history" id="history" hidden>
+            <h2>Recent runs</h2>
+            <p class="muted">Kept in this browser tab only.</p>
+            <ol id="runs"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section role="tabpanel" id="results" aria-labelledby="tab-results" hidden>
+      <div id="report"></div>
+    </section>
+
+    <section role="tabpanel" id="about" aria-labelledby="tab-about" hidden>
+      <div class="card prose">
+        <h2>What this is</h2>
+        <p>A research demo of complaint triage. It asks whether fine-tuning a small open model is worth it
+          compared with prompting the same model or using a simple text classifier.</p>
+        <h2>Data</h2>
+        <p>Labels and training text come from the public Consumer Complaint Database of the US Consumer
+          Financial Protection Bureau. Published narratives are not a sample of all consumers.</p>
+        <h2>Use</h2>
+        <p>Not for production decisions. Every example on this page is invented.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "system": "C",
+  "train_rows": 20000,
+  "features": 173242,
+  "chosen": {
+    "product": {
+      "C": 3.0,
+      "validation_accuracy": 0.82
+    },
+    "issue": {
+      "C": 3.0,
+      "validation_accuracy": 0.543
+    }
+  },
+  "seconds": 12456.6,
+  "scikit_learn": "1.9.1",
+  "provenance": {
+    "eval_plan_commit": "e8fe42ead7d75c20c722420dab8340fc64d78a7c",
+    "eval_plan_modified": false,
+    "code_commit": "ddda5816ebf995fbc8557f5432a8cac1017a47e8",
+    "sha256": {
+      "prompts/few_shot.txt": "375dd35290aacfc9c20ea5dd466f7c44b7d9be7c58af7a97a849ec4f1dc78705",
+      "prompts/finetune.txt": "8efed55ffd33bdf9a82d409526e8573f79f8a48841ae4a1c7d7b3b1cab4f2ab4",
+      "prompts/labels.json": "95b8986a5a441bec93d2784eb754d9620c7137971409e3f7c7397b5e5059a10b",
+      "prompts/zero_shot.txt": "8ce1fc84911192c9d0fbe631d5722c22a61087b2cd844b1c7fc89f294b5b9904",
+      "splits.json": "15b0f468eff57747d3b8c79d88ea52686d0247f4d516be4909e7b1da91ec6d23",
+      "EVAL_PLAN.md": "927ac462ec3100850d24ee3e4c86913281b2e7d2941a866d4536a04398d9f482"
+    }
+  },
+  "test": {
+    "n": 4000,
+    "valid_json": {
+      "count": 4000,
+      "n": 4000,
+      "rate": 1.0,
+      "ci95": [
+        0.9990405566951769,
+        1.0
+      ]
+    },
+    "product_exact": {
+      "count": 3250,
+      "n": 4000,
+      "rate": 0.8125,
+      "ci95": [
+        0.8001065770408098,
+        0.824293770893676
+      ]
+    },
+    "issue_exact": {
+      "count": 2114,
+      "n": 4000,
+      "rate": 0.5285,
+      "ci95": [
+        0.5130103705857171,
+        0.5439349411459079
+      ]
+    },
+    "both_exact": {
+      "count": 1982,
+      "n": 4000,
+      "rate": 0.4955,
+      "ci95": [
+        0.4800175032285494,
+        0.510991131761194
+      ]
+    },
+    "product_macro_f1": 0.6327114652575904,
+    "issue_macro_f1": 0.34408575148895826
+  },
+  "subset": {
+    "n": 500,
+    "valid_json": {
+      "count": 500,
+      "n": 500,
+      "rate": 1.0,
+      "ci95": [
+        0.9923756594190853,
+        1.0
+      ]
+    },
+    "product_exact": {
+      "count": 404,
+      "n": 500,
+      "rate": 0.808,
+      "ci95": [
+        0.7711796245637129,
+        0.8401237816384438
+      ]
+    },
+    "issue_exact": {
+      "count": 275,
+      "n": 500,
+      "rate": 0.55,
+      "ci95": [
+        0.5061772173891333,
+        0.5930603485527753
+      ]
+    },
+    "both_exact": {
+      "count": 258,
+      "n": 500,
+      "rate": 0.516,
+      "ci95": [
+        0.4722414639931954,
+        0.5595145571082153
+      ]
+    },
+    "product_macro_f1": 0.6086711591755406,
+    "issue_macro_f1": 0.3358902140075455
+  }
+}
