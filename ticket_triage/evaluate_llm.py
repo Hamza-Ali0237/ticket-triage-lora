@@ -10,9 +10,11 @@ repaired. Raw outputs may quote the narrative, so they go to --raw outside the r
 """
 
 import argparse
+import json
 import os
 import subprocess
 import time
+from contextlib import nullcontext
 from pathlib import Path
 
 import httpx
@@ -98,15 +100,49 @@ def peak_memory_mb(pid):
     return int(out.stdout) / 1024, "current"
 
 
-def run(rows, backend, tokenizer, system, labels):
+def read_partial(path, settings, ids, batch_size):
+    """Lines saved by an interrupted run, cut back to whole batches.
+
+    Padding depends on which prompts share a batch, so resuming has to start on the same
+    boundary as an uninterrupted run would use.
+    """
+    if not path or not Path(path).exists():
+        return []
+    lines = Path(path).read_text().split("\n")[:-1]  # anything after the last newline is torn
+    if not lines:
+        return []
+    if json.loads(lines[0]) != settings:
+        raise SystemExit(f"{path} was written with other settings, move it away first")
+    done = [json.loads(line) for line in lines[1:]]
+    if [d["id"] for d in done] != ids[: len(done)]:
+        raise SystemExit(f"{path} does not match the data file")
+    return done[: len(done) - len(done) % batch_size] if len(done) < len(ids) else done
+
+
+def run(rows, backend, tokenizer, system, labels, partial=None, settings=None, batch_size=1):
+    """With partial, every answer is appended to that file as it arrives, and a rerun picks up there."""
+    done = read_partial(partial, settings, [r["id"] for r in rows], batch_size)
+    if partial:
+        Path(partial).parent.mkdir(parents=True, exist_ok=True)
     prompt_text = system_prompt(PROMPT_FOR[system])
     prompts = [build_prompt(tokenizer, prompt_text, r["text"]) for r in rows]
-    scored, raw, seconds = [], [], []
-    for row, (text, took) in zip(rows, backend.generate(prompts), strict=True):
-        scored.append({**row, "pred": parse(text, labels)})
-        raw.append({"id": row["id"], "output": text})
-        if took is not None:
-            seconds.append(took)
+    answers = [(d["output"], d["seconds"]) for d in done]
+    with open(partial, "w") if partial else nullcontext() as out:
+        if out:
+            out.writelines(json.dumps(x, ensure_ascii=False) + "\n" for x in [settings, *done])
+            out.flush()
+        if len(answers) < len(rows):
+            for row, (text, took) in zip(
+                rows[len(done) :], backend.generate(prompts[len(done) :]), strict=True
+            ):
+                answers.append((text, took))
+                if out:
+                    line = {"id": row["id"], "output": text, "seconds": took}
+                    out.write(json.dumps(line, ensure_ascii=False) + "\n")
+                    out.flush()
+    scored = [{**r, "pred": parse(text, labels)} for r, (text, _) in zip(rows, answers, strict=True)]
+    raw = [{"id": r["id"], "output": text} for r, (text, _) in zip(rows, answers, strict=True)]
+    seconds = [took for _, took in answers if took is not None]
     return scored, raw, seconds
 
 
@@ -155,7 +191,12 @@ def main():
 
     rows = read_jsonl(args.data)[: args.limit]
     start = time.time()
-    scored, raw, seconds = run(rows, backend, tokenizer, args.system, load_labels())
+    # next to the raw outputs, outside the repository, since it may quote narratives
+    partial = Path(f"{args.raw}.partial")
+    size = 1 if args.url else args.batch_size
+    settings = {k: getattr(args, k) for k in ("system", "model", "revision", "adapter", "dtype")}
+    settings["batch_size"] = size
+    scored, raw, seconds = run(rows, backend, tokenizer, args.system, load_labels(), partial, settings, size)
     extra = {
         "system": args.system,
         # a local folder is recorded by name only, not by where it sits
@@ -173,6 +214,7 @@ def main():
         extra["server_memory_mb"] = {"value": round(mb), "kind": kind}
     write_jsonl(args.raw, raw)
     metrics = save(args.out, scored, extra, subset_ids())
+    partial.unlink()
     print(metrics.get("test") or metrics["subset"])
 
 
