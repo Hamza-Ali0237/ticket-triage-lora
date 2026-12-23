@@ -207,6 +207,8 @@ function svg(tag, attrs) {
   return node;
 }
 const pct = (x) => `${(100 * x).toFixed(1)}%`;
+// from the counts, so that exact halves round up
+const share = (p) => `${(Math.round((1000 * p.count) / p.n) / 10).toFixed(1)}%`;
 const points = (x) => `${x > 0 ? "+" : ""}${(100 * x).toFixed(1)}`;
 
 function intervalBar(p) {
@@ -225,7 +227,7 @@ function cell(label, ...children) {
 
 function proportionCell(label, p) {
   return cell(label,
-    el("span", { className: "num", textContent: `${p.count} of ${p.n}, ${pct(p.rate)}` }),
+    el("span", { className: "num", textContent: `${p.count} of ${p.n}, ${share(p)}` }),
     intervalBar(p),
     el("span", { className: "num muted", textContent: `95% interval ${pct(p.ci95[0])} to ${pct(p.ci95[1])}` }));
 }
@@ -264,7 +266,7 @@ function reading(systems, comparisons) {
     }[main.verdict_for_a]);
     const served = comparisons.find((x) => x.a_system === "E" && x.b_system === main.b_system);
     if (main.verdict_for_a === "win" && served && served.verdict_for_a !== "win") {
-      lines.push(`The served, quantized model did not keep that gain on the ${served.a.n} complaints it was scored on.`);
+      lines.push(`The served, quantized model did not keep that gain on the ${served.a.n} complaints it was scored on. A sample that size cannot separate differences of a few points, so this does not show that the gain was lost.`);
     }
   } else if (!["A", "B", "D", "E"].some((k) => systems[k])) {
     lines.push("Only the simple baselines have been run. No language model result exists yet, so nothing here says whether fine-tuning is worth it.");
@@ -274,8 +276,8 @@ function reading(systems, comparisons) {
   const c = systems.C?.test?.both_exact;
   const m = systems.majority?.test?.both_exact;
   if (c && m) {
-    lines.push(`The text classifier got both labels right on ${c.count} of ${c.n} complaints (${pct(c.rate)}). ` +
-      `Always answering the most common labels gets ${m.count} of ${m.n} (${pct(m.rate)}).`);
+    lines.push(`The text classifier got both labels right on ${c.count} of ${c.n} complaints (${share(c)}). ` +
+      `Always answering the most common labels gets ${m.count} of ${m.n} (${share(m)}).`);
   }
   return lines;
 }
@@ -283,7 +285,7 @@ function reading(systems, comparisons) {
 function servedCost(e) {
   const parts = [];
   if (e.latency_seconds) parts.push(`Latency per complaint on CPU: median ${e.latency_seconds.p50.toFixed(2)} s, 95th percentile ${e.latency_seconds.p95.toFixed(2)} s, over ${e.latency_seconds.n} requests on ${e.cpu_count} CPU cores.`);
-  if (e.server_memory_mb) parts.push(`Model server memory: ${e.server_memory_mb.value} MB (${e.server_memory_mb.kind}).`);
+  if (e.server_memory_mb) parts.push(`Model server memory: ${e.server_memory_mb.value} MB (${e.server_memory_mb.kind}), measured with llama.cpp's prompt cache on. The serving setup now turns that cache off.`);
   return parts.length ? el("div", { className: "card" }, el("h2", { textContent: "Cost of serving" }), ...parts.map((t) => el("p", { textContent: t }))) : null;
 }
 
